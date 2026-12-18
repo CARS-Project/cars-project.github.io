@@ -1,21 +1,45 @@
+---
+show_toc: true
+---
+
 # Events
 
 The CARS Project [team](team.md) are running a series of events in 2026 and 2027.
 
-## Webinar 1: [The life and times of British cars: Insights from a new data product derived from DVLA/DVSA information](https://events.teams.microsoft.com/event/67c22ac8-367f-40db-a908-24cc394c4978@bdeaeda8-c81d-45ce-863e-5232a535b7cb)
+## Webinar 1
 
-_Monday 23 November 2026, 10.00-12.00 GMT_
+**The life and times of British cars: Insights from a new data product derived from DVLA/DVSA information**
 
-The CARS project, Connecting Administrative Vehicle Data for Research on Sustainable Transport, is holding its first stakeholder webinar on Monday 23rd November 2026. CARS has combined, cleaned, and processed multiple datasets from the DfT, DVLA, and DVSA to produce the most comprehensive open overview of vehicle data across the UK from 2005 to 2025.  
+_<time datetime="2026-11-23">Monday 23 November 2026</time>_
 
-Currently, the UK does not publish spatially disaggregate vehicle usage statistics even though this is essential information for transport policy and planning. Further, the vehicle usage data released under Open Government Licence (OGL) cannot be easily used by researchers, analysts and policy makers, due to processing complexities and the sheer size of the data sets. To make this open data more accessible and useable, CARS has brought together three previously fragmented OGL datasets: the DVSA bulk MOT testing API, the anonymous release of MOT tests, and the DVLA Vehicle Enquiry Service API. By bringing together these datasets and undertaking extensive data cleaning, linkage and quality assurance, the project has created an array of accessible data products. These data products will help to enable more in-depth analyses of vehicle ownership, mileage, fleet composition, vehicle turnover, transport inequality and progress towards net zero goals.
+The CARS project (Connecting Administrative Vehicle Data for Research on Sustainable Transport) held its first stakeholder webinar on Monday 23 November 2026. CARS has combined, cleaned, and processed multiple datasets from the DfT, DVLA, and DVSA to produce the most comprehensive open overview of vehicle data across the UK from 2005 to 2025.
 
-Our first stakeholder webinar will introduce the CARS project; the data resources being developed and their potential applications. Attendees from academia, government and industry will hear about the origins of the project, the data sources and processing methods used to create the linked dataset, and the planned family of vehicle-level and geographically aggregated data outputs. Participants will be invited to provide feedback on the proposed data products, including potential use cases, requests for specific data extracts or samples, and the value of providing data at finer spatial resolutions.  
+Our first stakeholder webinar introduced the CARS project, the data resources being developed and their potential applications. Attendees from academia, government and industry heard about the origins of the project, the data sources and processing methods used to create the linked dataset, and the planned family of vehicle-level and geographically aggregated data outputs. Participants were invited to provide feedback on the proposed data products, including potential use cases, requests for specific data extracts or samples, and the value of providing data at finer spatial resolutions.
 
-## Webinar 2: The life and times of British cars: Under the bonnet
+<a href="https://www.youtube.com/watch?v=SzEqI8ETAbs&list=PLMHxRTDPb2eQ" class="btn btn-dark">Watch recording of the webinar</a>
 
-_Tuesday 26 January 2027_
+## Webinar 2
 
-In this webinar, we will describe the algorithms to process data and the database architecture built to implement the data processing.
+**The life and times of British cars: Under the bonnet**
 
-Further details to follow.
+_<time datetime="2027-01-26T12:00+0000">Tuesday 26 January 2027, 12-2pm</time>_
+
+Join us for a preview and technical deep dive of the new [CARS dataset](/data/) covering the usage of all UK cars and light vehicles from 2005–2025. This unique longitudinal dataset transforms complex, large-scale government datasets into accessible, analysis-ready data products for researchers, analysts and policy makers.
+
+Building on our first [non-technical webinar](https://www.youtube.com/watch?v=SzEqI8ETAbs&list=PLMHxRTDPb2eQ) we will detail the methods and algorithms used to create this unique resource, including the breadth of the dataset, the choices and assumptions made, and how the data can be used in your own research.
+
+By attending, you will have the opportunity to ask questions about the dataset and learn about [our upcoming Hackathon](https://forms.cloud.microsoft/e/3ZzQqq9wZ0) to be held in March ahead of the public data release.
+
+<a href="https://events.teams.microsoft.com/event/fa60ffed-e111-4154-8c2d-1b5e21528933@bdeaeda8-c81d-45ce-863e-5232a535b7cb" class="btn btn-dark">Register for the webinar</a>
+
+## Hackathon
+
+**The CARS project dataset**
+
+_<time datetime="2027-03-19">Friday 19 March 2027</time>_
+
+The hackathon will give attendees the opportunity to evaluate a beta version of the [CARS dataset](/data/). It will be an opportunity to meet and collaborate with the team behind the dataset and other potential data users, to explore potential research questions, and provide feedback ahead of the dataset's public release later in the year.
+
+The hackathon has limited capacity, thus the research team will review and select participants by Monday 1 February.
+
+<a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=qO3qvR3IzkWGPlIypTW3y0pDbnBlOVVCuQm64DTNwA5UNUpESURPWEoyM1hEODNLWFpVVzJDWEw0SiQlQCN0PWcu" class="btn btn-dark">Express interest in the hackathon</a>
