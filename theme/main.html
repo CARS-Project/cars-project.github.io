@@ -3,8 +3,13 @@
 {%- block next_prev %}{# Remove previous/next buttons #}{%- endblock %}
 
 {%- block content %}
-    {# Hide TOC #}
-    <div class="col-md-8 offset-md-2" role="main">{% include "content.html" %}</div>
+    {% if page.meta.show_toc %}
+        <div class="col-md-9" role="main">{% include "content.html" %}</div>
+        <div class="col-md-3">{% include "toc.html" %}</div>
+    {% else %}
+        {# Hide TOC by default, unless show_toc: true in frontmatter #}
+        <div class="col-md-8 offset-md-2" role="main">{% include "content.html" %}</div>
+    {% endif %}
 {%- endblock %}
 
 {%- block footer %}
